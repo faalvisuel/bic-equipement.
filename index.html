@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIC Équipement – Bureautique, informatique et consommables à Dakar</title>
+<meta name="description" content="BIC Équipement SARL, Médina Dakar : informatique, imprimantes, cartouches et toners, papeterie, impression et mobilier de bureau. Devis gratuit.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1B2761;--blue:#2F6FD1;--sky:#A9C8EE;--red:#C8102E;--red-d:#9E0C24;--bg:#F3F6FB;--ink:#0F172A;--gray:#56607A;--line:#E2E8F0;--tint:#E7EFFB;--green:#1F9D55}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+h1,h2,h3,h4,p{margin:0}
+a{color:var(--red);text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:10px;font:600 15px Poppins,sans-serif;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.b-red{background:var(--red);color:#fff}.b-red:hover{background:var(--red-d)}
+.b-navy{background:var(--navy);color:#fff}
+.b-white{background:#fff;color:var(--navy)}
+.b-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.b-line{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.b-green{background:var(--green);color:#fff}
+.b-full{width:100%}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:2px;color:var(--red);text-transform:uppercase}
+.h2{font-size:clamp(28px,4vw,40px);line-height:1.2;font-weight:700}
+.lead{font-size:17px;color:var(--gray);line-height:1.65}
+.center{text-align:center;margin:0 auto}
+.sec{padding:88px 0}
+.bg{background:var(--bg)}
+.navy{background:var(--navy);color:#fff}
+.tile{width:56px;height:56px;border-radius:14px;background:var(--tint);display:flex;align-items:center;justify-content:center;flex:none}
+.tile svg{width:26px;height:26px;stroke:var(--blue)}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.grid{display:grid;gap:24px}
+.g3{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 16px 36px rgba(15,23,42,.10);transform:translateY(-3px)}
+/* header */
+.topbar{background:var(--navy);color:#fff;font-size:13px}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;padding-top:9px;padding-bottom:9px}
+.topbar span,.topbar a{display:flex;gap:8px;align-items:center;color:#fff}
+.topbar .ico{width:15px;height:15px;stroke:var(--sky)}
+.topbar .right{margin-left:auto;color:var(--sky);font-weight:500}
+header.main{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.main .wrap{display:flex;align-items:center;gap:28px;padding-top:12px;padding-bottom:12px}
+.logo img{height:54px;width:auto}
+nav.menu{display:flex;gap:26px;flex:1;justify-content:center}
+nav.menu a{color:var(--ink);font-weight:500;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+nav.menu a.on{color:var(--red);font-weight:600;border-color:var(--red)}
+.search{display:flex;align-items:center;gap:8px;background:var(--bg);border-radius:10px;padding:0 14px;min-height:44px}
+.search input{border:0;background:transparent;outline:0;font:14px Poppins,sans-serif;width:170px}
+.iconbtn{position:relative;width:44px;height:44px;border-radius:10px;background:var(--bg);display:flex;align-items:center;justify-content:center;color:var(--navy);border:0;cursor:pointer}
+.badge{position:absolute;top:-5px;right:-5px;background:var(--red);color:#fff;font-size:11px;font-weight:700;border-radius:999px;min-width:19px;height:19px;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.burger{display:none}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 80px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500}
+.dot{width:8px;height:8px;border-radius:4px;background:var(--red)}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.12;margin:22px 0}
+.hero p.l{color:var(--sky);font-size:18px;line-height:1.65}
+.stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:30px}
+.stats b{display:block;font-size:22px}
+.stats span{font-size:13px;color:var(--sky)}
+.hero-img{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:560/460;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.float{position:absolute;left:20px;bottom:20px;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.float .tile{width:40px;height:40px;border-radius:10px;background:#FBE7EA}.float .tile svg{width:20px;height:20px;stroke:var(--red)}
+/* features */
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:30px;padding-bottom:30px}
+.feat{display:flex;gap:14px;align-items:flex-start}
+.feat .tile{width:52px;height:52px;border-radius:26px;background:#fff}
+.feat h3{font-size:16px;font-weight:600}.feat p{font-size:13px;color:var(--gray)}
+/* cards */
+.cat{padding:28px;display:flex;flex-direction:column;gap:14px;color:inherit;cursor:pointer}
+.cat h3{font-size:20px;font-weight:600}.cat p{font-size:14px;color:var(--gray);flex:1}
+.more{display:flex;align-items:center;gap:6px;color:var(--red);font-weight:600;font-size:14px}
+.prod{display:flex;flex-direction:column;overflow:hidden;color:inherit}
+.prod .im{aspect-ratio:282/200;background:var(--bg);overflow:hidden}
+.prod .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.prod:hover .im img{transform:scale(1.05)}
+.prod .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.prod .ct{font-size:11px;font-weight:600;letter-spacing:1.5px;color:var(--blue);text-transform:uppercase}
+.prod h3{font-size:17px;line-height:1.35;font-weight:600}
+.prod .ds{font-size:13px;color:var(--gray);flex:1}
+.prod .ft{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:6px}
+.price{font-size:14px;font-weight:600;color:var(--navy)}
+.mini{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:8px 12px;font:600 13px Poppins,sans-serif;cursor:pointer}
+.mini svg{width:16px;height:16px}
+.mini.ok{background:var(--green)}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split img{border-radius:24px;width:100%;aspect-ratio:520/420;object-fit:cover}
+.checks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:500}
+.checks i{width:26px;height:26px;border-radius:13px;background:var(--tint);display:flex;align-items:center;justify-content:center;flex:none}
+.checks i svg{width:14px;height:14px;stroke:var(--blue);stroke-width:3}
+.steps .st{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.steps .tile{background:rgba(255,255,255,.12)}.steps .tile svg{stroke:#fff}
+.steps p{color:var(--sky);font-size:14px}
+.banner{border-radius:28px;padding:56px 64px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.banner.red{background:linear-gradient(120deg,var(--red),#8E0B21);color:#fff}
+.banner.navy{background:var(--navy);color:#fff}
+/* page hero */
+.phero{background:var(--navy);color:#fff;padding:52px 0 60px}
+.crumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sky);flex-wrap:wrap}
+.crumb a{color:var(--sky)}.crumb b{color:#fff;font-weight:500}
+.phero h1{font-size:clamp(30px,4.5vw,46px);line-height:1.15;margin:12px 0 14px;max-width:880px}
+.phero p{color:var(--sky);font-size:17px;max-width:700px}
+/* catalogue */
+.catlay{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:start}
+.filters{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:24px;position:sticky;top:100px}
+.filters h4{font-size:16px;margin-bottom:10px}
+.fbtn{display:flex;justify-content:space-between;width:100%;min-height:44px;align-items:center;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:#fff;font:500 14px Poppins,sans-serif;cursor:pointer;margin-bottom:8px;color:var(--ink)}
+.fbtn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+select,input,textarea{font:14px Poppins,sans-serif;color:var(--ink)}
+.field{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500}
+.row .field{flex:1 1 220px}
+.field input,.field select,.field textarea{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:0 16px;min-height:48px;width:100%;outline:none}
+.field textarea{padding:14px 16px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);background:#fff}
+.row{display:flex;flex-wrap:wrap;gap:16px}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.empty{text-align:center;padding:48px;color:var(--gray)}
+/* product */
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.gal .main{border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:var(--bg)}
+.gal .main img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.thumbs button{border:2px solid transparent;border-radius:12px;overflow:hidden;padding:0;cursor:pointer;aspect-ratio:4/3;background:var(--bg)}
+.thumbs button.on{border-color:var(--navy)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.avail{display:inline-flex;gap:8px;align-items:center;background:#E6F4EC;color:#166534;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.qty button{width:44px;height:46px;border:0;background:#fff;cursor:pointer;font-size:20px;color:var(--ink)}
+.qty span{width:40px;text-align:center;font-weight:600}
+.tabs{display:flex;gap:10px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:#fff;font:500 14px Poppins,sans-serif;cursor:pointer}
+.tabs button.on{background:var(--navy);color:#fff}
+.spec{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.spec span:first-child{color:var(--gray)}
+/* devis */
+.line{display:flex;align-items:center;gap:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;flex-wrap:wrap}
+.line img{width:96px;height:76px;object-fit:cover;border-radius:12px}
+.line .in{flex:1 1 200px}
+.del{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--red);display:flex;align-items:center;justify-content:center}
+.coord{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.coord small{display:block;color:var(--gray);font-size:13px}.coord b{font-size:16px}
+.map{border-radius:16px;overflow:hidden;border:0;width:100%;height:260px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+summary{font-weight:600;cursor:pointer}
+details p{color:var(--gray);font-size:14px;padding-top:10px}
+/* footer */
+footer{background:var(--navy);color:var(--sky);padding:64px 0 28px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:16px;margin-bottom:14px}
+footer a{color:var(--sky);display:block;margin-bottom:10px}
+footer a:hover{color:#fff}
+footer .soc{display:flex;gap:10px;margin-top:18px}
+footer .soc a{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;margin:0;color:#fff}
+footer .bot{border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:29px;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.wa-float svg{width:28px;height:28px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:#fff;padding:14px 20px;border-radius:12px;font-size:14px;z-index:70;transition:transform .3s;display:flex;gap:12px;align-items:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.toast a{color:#fff;font-weight:600;text-decoration:underline}
+.page{display:none;animation:fade .35s}
+.page.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.credit{font-size:11px;opacity:.7}
+/* responsive */
+@media (max-width:1100px){.search{display:none}nav.menu{gap:18px}}
+@media (max-width:900px){
+ .hero .wrap,.split,.pd,.catlay{grid-template-columns:1fr}
+ .feats{grid-template-columns:repeat(2,1fr)}
+ footer .cols{grid-template-columns:1fr 1fr}
+ .filters{position:static}
+ .burger{display:flex}
+ nav.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.06)}
+ nav.menu.open{display:flex}
+ nav.menu a{padding:12px 0;border-bottom:1px solid var(--line)}
+ header.main .devis-btn{display:none}
+ .topbar .right,.topbar .mail{display:none}
+ .banner{padding:36px 28px}
+ .sec{padding:64px 0}
+}
+@media (max-width:560px){.feats{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr}.logo img{height:44px}.hero{padding:48px 0 56px}.box{padding:22px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-laptop" viewBox="0 0 24 24"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></symbol>
+<symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+<symbol id="i-ink" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="i-notebook" viewBox="0 0 24 24"><path d="M2 6h4M2 10h4M2 14h4M2 18h4"/><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M16 2v20"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/></symbol>
+<symbol id="i-chair" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M5 18v2M19 18v2"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+</svg>
+
+<div class="topbar"><div class="wrap">
+<span><svg class="ico"><use href="#i-pin"/></svg>Médina, rue 17 x 18 – Dakar</span>
+<a href="tel:+221772785892"><svg class="ico"><use href="#i-phone"/></svg>+221 77 278 58 92</a>
+<a class="mail" href="mailto:cb2s2020@gmail.com"><svg class="ico"><use href="#i-mail"/></svg>cb2s2020@gmail.com</a>
+<span class="right">Livraison à Dakar et environs</span>
+</div></div>
+
+<header class="main"><div class="wrap">
+<a class="logo" href="#/" aria-label="BIC Équipement – accueil"><img src="logo.svg" alt="BIC Équipement SARL"></a>
+<nav class="menu" id="menu" aria-label="Navigation principale">
+<a href="#/" data-p="accueil">Accueil</a><a href="#/catalogue" data-p="catalogue">Catalogue</a><a href="#/services" data-p="services">Services</a><a href="#/apropos" data-p="apropos">À propos</a><a href="#/contact" data-p="contact">Contact</a>
+</nav>
+<form class="search" id="searchForm" role="search"><svg class="ico" style="color:var(--gray)"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Rechercher un produit" aria-label="Rechercher un produit"></form>
+<a class="iconbtn" href="#/devis" aria-label="Ma demande de devis"><svg class="ico"><use href="#i-cart"/></svg><span class="badge" id="badge">0</span></a>
+<a class="btn b-red devis-btn" href="#/devis">Demander un devis</a>
+<button class="iconbtn burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+</div></header>
+
+<main id="app">
+
+<!-- ACCUEIL -->
+<section class="page" id="p-accueil">
+<div class="hero"><div class="wrap">
+<div>
+<span class="pill"><span class="dot"></span>Particuliers &amp; Professionnels</span>
+<h1>Tout votre équipement de bureau, au meilleur prix à Dakar</h1>
+<p class="l">Informatique, imprimantes, cartouches d’encre et toners, papeterie, impression et mobilier : BIC Équipement vous garantit le meilleur prix, le meilleur choix et les conseils les plus pertinents.</p>
+<div class="row" style="margin-top:28px"><a class="btn b-red" href="#/catalogue"><svg class="ico"><use href="#i-grid"/></svg>Voir nos produits</a><a class="btn b-ghost" target="_blank" rel="noopener" href="https://wa.me/221772785892"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp : 77 278 58 92</a></div>
+<div class="stats"><div><b>Depuis 2021</b><span>Au service des Dakarois</span></div><div><b>6 univers</b><span>Produits &amp; services</span></div><div><b>Devis gratuit</b><span>Pour particuliers et pros</span></div></div>
+</div>
+<div class="hero-img"><img data-img="hero" alt="Une professionnelle travaille sur son ordinateur portable au bureau"><div class="float"><span class="tile"><svg class="ico"><use href="#i-truck"/></svg></span><div><b style="font-size:14px">Livraison rapide</b><div style="font-size:12px;color:var(--gray)">Partout à Dakar</div></div></div></div>
+</div></div>
+<div class="bg"><div class="wrap feats" id="feats"></div></div>
+<div class="sec"><div class="wrap">
+<div class="center" style="max-width:820px;text-align:center"><p class="eyebrow">Nos univers</p><h2 class="h2" style="margin:12px 0">Tout pour équiper votre bureau</h2><p class="lead">Que vous soyez un particulier ou un professionnel, chez BIC Équipement on s’y retrouve toujours.</p></div>
+<div class="grid g3" id="cats" style="margin-top:48px"></div>
+</div></div>
+<div class="sec bg"><div class="wrap">
+<div class="toolbar" style="align-items:flex-end;margin-bottom:40px"><div><p class="eyebrow">Produits phares</p><h2 class="h2" style="margin-top:10px">Les incontournables du moment</h2></div><a class="btn b-navy" href="#/catalogue">Voir tout le catalogue<svg class="ico"><use href="#i-arrow"/></svg></a></div>
+<div class="grid g4" id="top"></div>
+</div></div>
+<div class="sec"><div class="wrap split">
+<img data-img="duo" alt="Deux collaborateurs travaillent ensemble sur un ordinateur portable">
+<div style="display:flex;flex-direction:column;gap:20px"><p class="eyebrow">Qui sommes-nous ?</p><h2 class="h2">BIC Équipement, votre partenaire bureautique depuis 2021</h2>
+<p class="lead">Société créée en janvier 2021 et basée à la Médina, BIC Équipement SARL accompagne particuliers, entreprises, écoles et administrations dans l’équipement de leurs bureaux : bureautique, informatique et consommables.</p>
+<ul class="checks"><li><i><svg class="ico"><use href="#i-check"/></svg></i>Produits de grandes marques, neufs et garantis</li><li><i><svg class="ico"><use href="#i-check"/></svg></i>Devis gratuits pour les professionnels</li><li><i><svg class="ico"><use href="#i-check"/></svg></i>Conseil personnalisé avant chaque achat</li></ul>
+<div><a class="btn b-navy" href="#/apropos">En savoir plus<svg class="ico"><use href="#i-arrow"/></svg></a></div></div>
+</div></div>
+<div class="sec navy"><div class="wrap">
+<div style="text-align:center"><p class="eyebrow" style="color:var(--sky)">Comment commander</p><h2 class="h2" style="margin-top:12px">Simple, rapide et sans engagement</h2></div>
+<div class="grid g3 steps" style="margin-top:44px">
+<div class="st"><span class="tile"><svg class="ico"><use href="#i-search"/></svg></span><h3>1. Choisissez</h3><p>Parcourez le catalogue ou dites-nous ce dont vous avez besoin.</p></div>
+<div class="st"><span class="tile"><svg class="ico"><use href="#i-file"/></svg></span><h3>2. Recevez votre devis</h3><p>Nous vous envoyons un devis clair, rapidement.</p></div>
+<div class="st"><span class="tile"><svg class="ico"><use href="#i-truck"/></svg></span><h3>3. Retrait ou livraison</h3><p>En boutique à la Médina ou livré à Dakar.</p></div>
+</div></div></div>
+<div class="sec"><div class="wrap"><div class="banner red">
+<div style="max-width:640px"><p class="eyebrow" style="color:#fff">Service impression</p><h2 style="font-size:clamp(24px,3vw,32px);line-height:1.25;margin:10px 0">Besoin d’imprimer, photocopier ou relier vos documents ?</h2><p>Envoyez-nous vos fichiers : nous les préparons rapidement, en petite ou grande quantité.</p></div>
+<a class="btn b-white" href="#/services"><svg class="ico"><use href="#i-upload"/></svg>Envoyer mes fichiers</a>
+</div></div></div>
+</section>
+
+<!-- CATALOGUE -->
+<section class="page" id="p-catalogue">
+<div class="phero"><div class="wrap"><nav class="crumb"><a href="#/">Accueil</a><svg class="ico" style="width:14px"><use href="#i-chev"/></svg><b>Catalogue</b></nav><h1>Tous nos produits</h1><p>Informatique, impression, consommables, papeterie et mobilier : trouvez ce qu’il vous faut et demandez votre devis.</p></div></div>
+<div class="sec bg" style="padding-top:48px"><div class="wrap catlay">
+<aside class="filters"><div><h4>Catégories</h4><div id="fcats"></div></div>
+<div style="background:var(--navy);border-radius:14px;padding:20px;color:#fff;display:flex;flex-direction:column;gap:10px"><b>Vous ne trouvez pas ?</b><span style="font-size:13px;color:var(--sky)">Dites-nous ce qu’il vous faut, on le trouve pour vous.</span><a class="btn b-green" target="_blank" rel="noopener" href="https://wa.me/221772785892"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp</a></div></aside>
+<div><div class="toolbar"><span id="count" style="color:var(--gray)"></span><label style="display:flex;gap:10px;align-items:center;font-size:14px;color:var(--gray)">Trier par <select id="sort" style="border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px;background:#fff"><option value="r">Pertinence</option><option value="a">Nom (A à Z)</option><option value="z">Nom (Z à A)</option></select></label></div>
+<div class="grid g3" id="list"></div></div>
+</div></div>
+</section>
+
+<!-- PRODUIT -->
+<section class="page" id="p-produit"><div class="sec" style="padding-top:28px"><div class="wrap" id="pdetail"></div></div></section>
+
+<!-- SERVICES -->
+<section class="page" id="p-services">
+<div class="phero"><div class="wrap"><nav class="crumb"><a href="#/">Accueil</a><svg class="ico" style="width:14px"><use href="#i-chev"/></svg><b>Services</b></nav><h1>Bien plus qu’une boutique</h1><p>Impression, reliure, conseil, devis et livraison : nous vous accompagnons à chaque étape.</p></div></div>
+<div class="sec"><div class="wrap"><div style="text-align:center"><p class="eyebrow">Ce que nous faisons</p><h2 class="h2" style="margin-top:12px">Des services pensés pour vous faire gagner du temps</h2></div><div class="grid g3" id="servs" style="margin-top:48px"></div></div></div>
+<div class="sec bg"><div class="wrap split" style="align-items:start">
+<div style="display:flex;flex-direction:column;gap:20px"><p class="eyebrow">Tarifs impression</p><h2 class="h2">Des prix clairs pour vos impressions</h2><p class="lead">Tarifs dégressifs pour les grandes quantités. Contactez-nous pour un devis sur mesure.</p>
+<div class="card" style="padding:8px 24px" id="tarifs"></div>
+<img data-img="impression" alt="Une employée utilise une imprimante au bureau" style="aspect-ratio:16/10"></div>
+<form class="box" id="printForm"><h3 style="font-size:22px">Envoyez votre demande d’impression</h3>
+<p style="font-size:14px;color:var(--gray)">Remplissez le formulaire : votre demande s’ouvre dans WhatsApp, il ne reste plus qu’à joindre vos fichiers.</p>
+<div class="row"><label class="field">Nom complet<input name="nom" required placeholder="Votre nom"></label><label class="field">Téléphone<input name="tel" type="tel" required placeholder="77 000 00 00"></label></div>
+<div class="row"><label class="field">Type d’impression<select name="type"><option>Noir et blanc</option><option>Couleur</option><option>Photocopie</option><option>Reliure</option><option>Plastification</option></select></label><label class="field">Nombre d’exemplaires<input name="nb" type="number" min="1" value="1"></label></div>
+<label class="field">Instructions<textarea name="msg" rows="3" placeholder="Recto-verso, format, délai…"></textarea></label>
+<button class="btn b-red" type="submit"><svg class="ico"><use href="#i-chat"/></svg>Envoyer sur WhatsApp</button></form>
+</div></div>
+<div class="sec"><div class="wrap"><div class="banner navy"><div style="max-width:640px"><p class="eyebrow" style="color:var(--sky)">Entreprises &amp; écoles</p><h2 style="font-size:clamp(24px,3vw,32px);line-height:1.25;margin:10px 0">Équipez toute votre structure avec un seul interlocuteur</h2><p style="color:var(--sky)">Matériel informatique, consommables et fournitures : recevez un devis groupé.</p></div><a class="btn b-red" href="#/devis"><svg class="ico"><use href="#i-file"/></svg>Demander un devis</a></div></div></div>
+</section>
+
+<!-- A PROPOS -->
+<section class="page" id="p-apropos">
+<div class="phero"><div class="wrap"><nav class="crumb"><a href="#/">Accueil</a><svg class="ico" style="width:14px"><use href="#i-chev"/></svg><b>À propos</b></nav><h1>Que vous soyez particulier ou professionnel, chez BIC Équipement on s’y retrouve toujours</h1><p>Bureautique, informatique et consommables depuis 2021, à la Médina.</p></div></div>
+<div class="sec"><div class="wrap split">
+<div style="display:flex;flex-direction:column;gap:20px"><p class="eyebrow">Notre histoire</p><h2 class="h2">Une société dakaroise au service de vos bureaux</h2>
+<p class="lead">BIC Équipement SARL est une société associée créée en janvier 2021. Nous évoluons principalement dans la bureautique, l’informatique et les consommables.</p>
+<p class="lead">Nous proposons tous les produits et toutes les solutions adaptées à vos besoins à travers nos univers : informatique, imprimantes, cartouches d’encre et toners, papeterie et impression.</p></div>
+<img data-img="equipe" alt="Une équipe souriante au bureau">
+</div></div>
+<div class="sec bg"><div class="wrap"><div style="text-align:center;max-width:820px;margin:0 auto"><p class="eyebrow">Notre engagement</p><h2 class="h2" style="margin-top:12px">Le meilleur prix, le meilleur choix et les conseils les plus pertinents</h2></div>
+<div class="grid g3" style="margin-top:44px">
+<div class="card cat" style="cursor:default"><span class="tile"><svg class="ico"><use href="#i-tag"/></svg></span><h3>Le meilleur prix</h3><p>Des tarifs compétitifs sur toutes nos gammes.</p></div>
+<div class="card cat" style="cursor:default"><span class="tile"><svg class="ico"><use href="#i-layers"/></svg></span><h3>Le meilleur choix</h3><p>Un large catalogue pour tous les besoins.</p></div>
+<div class="card cat" style="cursor:default"><span class="tile"><svg class="ico"><use href="#i-headset"/></svg></span><h3>Les meilleurs conseils</h3><p>Une équipe qui vous oriente vers le bon produit.</p></div>
+</div></div></div>
+<div class="sec navy"><div class="wrap"><div style="text-align:center"><p class="eyebrow" style="color:var(--sky)">Ils nous font confiance</p><h2 class="h2" style="margin-top:12px">Nous équipons tout le monde</h2></div>
+<div class="grid g4 steps" style="margin-top:40px">
+<div class="st" style="flex-direction:row;align-items:center"><span class="tile"><svg class="ico"><use href="#i-user"/></svg></span><h3>Particuliers</h3></div>
+<div class="st" style="flex-direction:row;align-items:center"><span class="tile"><svg class="ico"><use href="#i-building"/></svg></span><h3>Entreprises</h3></div>
+<div class="st" style="flex-direction:row;align-items:center"><span class="tile"><svg class="ico"><use href="#i-school"/></svg></span><h3>Écoles</h3></div>
+<div class="st" style="flex-direction:row;align-items:center"><span class="tile"><svg class="ico"><use href="#i-users"/></svg></span><h3>Administrations</h3></div>
+</div></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact">
+<div class="phero"><div class="wrap"><nav class="crumb"><a href="#/">Accueil</a><svg class="ico" style="width:14px"><use href="#i-chev"/></svg><b>Contact</b></nav><h1>Parlons de votre projet</h1><p>Demandez un devis ou passez nous voir à la Médina : notre équipe vous répond rapidement.</p></div></div>
+<div class="sec bg" style="padding-top:64px"><div class="wrap split" style="align-items:start">
+<div style="display:flex;flex-direction:column;gap:16px">
+<img data-img="contact" alt="Une conseillère répond au téléphone devant son ordinateur" style="aspect-ratio:16/9">
+<div class="coord"><span class="tile"><svg class="ico"><use href="#i-pin"/></svg></span><div><small>Adresse</small><b>Médina, rue 17 x 18, Dakar – Sénégal</b></div></div>
+<a class="coord" href="tel:+221772785892" style="color:inherit"><span class="tile"><svg class="ico"><use href="#i-phone"/></svg></span><div><small>Téléphone / WhatsApp</small><b>+221 77 278 58 92</b></div></a>
+<a class="coord" href="mailto:cb2s2020@gmail.com" style="color:inherit"><span class="tile"><svg class="ico"><use href="#i-mail"/></svg></span><div><small>E-mail</small><b>cb2s2020@gmail.com</b></div></a>
+<iframe class="map" title="Carte : Médina, Dakar" loading="lazy" src="https://www.google.com/maps?q=M%C3%A9dina%20rue%2017%20x%2018%20Dakar&output=embed"></iframe>
+</div>
+<form class="box" id="contactForm"><h2 style="font-size:24px">Envoyez-nous un message</h2>
+<div class="row"><label class="field">Nom complet<input name="nom" required placeholder="Votre nom"></label><label class="field">Téléphone<input name="tel" type="tel" required placeholder="77 000 00 00"></label></div>
+<div class="row"><label class="field">E-mail<input name="mail" type="email" placeholder="vous@exemple.com"></label><label class="field">Vous êtes<select name="qui"><option>Particulier</option><option>Entreprise</option><option>École</option><option>Administration</option></select></label></div>
+<label class="field">Objet<select name="objet"><option>Demande de devis</option><option>Information produit</option><option>Service impression</option><option>Autre</option></select></label>
+<label class="field">Message<textarea name="msg" rows="5" required placeholder="Décrivez votre besoin (produits, quantités, délais)…"></textarea></label>
+<button class="btn b-red" type="submit"><svg class="ico"><use href="#i-chat"/></svg>Envoyer sur WhatsApp</button>
+<p style="font-size:13px;color:var(--gray);text-align:center">Votre message s’ouvre dans WhatsApp, prêt à être envoyé au 77 278 58 92.</p></form>
+</div></div>
+<div class="sec"><div class="wrap" style="max-width:860px"><div style="text-align:center;margin-bottom:36px"><p class="eyebrow">Questions fréquentes</p><h2 class="h2" style="margin-top:12px">Vous vous demandez peut-être…</h2></div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<details open><summary>Livrez-vous à domicile ?</summary><p>Oui, à Dakar et environs. Les frais sont indiqués avec votre devis.</p></details>
+<details><summary>Comment obtenir un devis ?</summary><p>Ajoutez des produits à votre sélection puis envoyez la demande, ou écrivez-nous sur WhatsApp au 77 278 58 92, ou passez en boutique.</p></details>
+<details><summary>Vendez-vous aux entreprises et écoles ?</summary><p>Oui, nous préparons des devis groupés pour les professionnels et les établissements.</p></details>
+<details><summary>Où se trouve la boutique ?</summary><p>À la Médina, rue 17 x 18, Dakar.</p></details>
+</div></div></div>
+</section>
+
+<!-- DEVIS -->
+<section class="page" id="p-devis">
+<div class="phero"><div class="wrap"><nav class="crumb"><a href="#/">Accueil</a><svg class="ico" style="width:14px"><use href="#i-chev"/></svg><b>Demande de devis</b></nav><h1>Votre sélection</h1><p>Vérifiez les produits et quantités, puis envoyez votre demande : nous revenons vers vous avec un devis gratuit.</p></div></div>
+<div class="sec bg" style="padding-top:48px"><div class="wrap split" style="grid-template-columns:1.5fr 1fr;align-items:start">
+<div style="display:flex;flex-direction:column;gap:14px"><p id="dcount" style="color:var(--gray)"></p><div id="lines" style="display:flex;flex-direction:column;gap:14px"></div><a href="#/catalogue" style="font-weight:600;display:flex;gap:8px;align-items:center">+ Ajouter d’autres produits</a></div>
+<form class="box" id="devisForm"><h2 style="font-size:22px">Vos coordonnées</h2>
+<label class="field">Nom complet / Structure<input name="nom" required placeholder="Votre nom ou entreprise"></label>
+<label class="field">Téléphone<input name="tel" type="tel" required placeholder="77 000 00 00"></label>
+<label class="field">Mode de réception<select name="mode"><option>Retrait en boutique (Médina)</option><option>Livraison à Dakar</option></select></label>
+<label class="field">Précisions<textarea name="msg" rows="3" placeholder="Marque souhaitée, délai…"></textarea></label>
+<button class="btn b-green" type="submit"><svg class="ico"><use href="#i-chat"/></svg>Envoyer ma demande sur WhatsApp</button>
+<p style="font-size:12px;color:var(--gray);text-align:center">Devis gratuit et sans engagement.</p></form>
+</div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><img src="logo-blanc.svg" alt="BIC Équipement SARL" style="height:64px;width:auto;margin-bottom:16px"><p>Bureautique, informatique et consommables pour particuliers et professionnels à Dakar.</p>
+<div class="soc"><a href="https://www.facebook.com/bicequipementsn/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" style="width:18px"><use href="#i-fb"/></svg></a><a href="https://wa.me/221772785892" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" style="width:18px"><use href="#i-chat"/></svg></a><a href="mailto:cb2s2020@gmail.com" aria-label="E-mail"><svg class="ico" style="width:18px"><use href="#i-mail"/></svg></a></div></div>
+<div><h4>Produits</h4><a href="#/catalogue/Informatique">Informatique</a><a href="#/catalogue/Imprimantes">Imprimantes</a><a href="#/catalogue/Consommables">Cartouches &amp; toners</a><a href="#/catalogue/Papeterie">Papeterie</a><a href="#/catalogue/Mobilier">Mobilier de bureau</a></div>
+<div><h4>Services</h4><a href="#/services">Impression &amp; reprographie</a><a href="#/devis">Devis entreprises</a><a href="#/contact">Livraison</a><a href="#/contact">Conseil</a></div>
+<div><h4>BIC Équipement</h4><a href="#/apropos">À propos</a><a href="#/contact">Contact</a><a href="#/contact">Médina, rue 17 x 18, Dakar</a><a href="tel:+221772785892">+221 77 278 58 92</a><a href="mailto:cb2s2020@gmail.com">cb2s2020@gmail.com</a></div>
+</div>
+<div class="bot"><span>© 2026 BIC Équipement SARL – Tous droits réservés</span><span class="credit">Maquette de démonstration · Photos : Freepik</span></div>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/221772785892" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA = "221772785892";
+const U = "https://img.magnific.com/free-photo/";
+const IMG = {
+ hero: U+"african-american-startup-employee-sitting-desk-opening-laptop-starting-type-keyboard-working-sales-statistics-business-woman-modern-busy-office-beginning-work-morning_482257-49088.jpg",
+ duo: U+"people-business-teamwork-cooperation-concept-two-african-american-corporate-workers-formal-clothing-working-together-common-presentation-generic-laptop-computer-modern-office_273609-321.jpg",
+ equipe: U+"smiling-african-american-team-taking-photos-corporate-office_482257-122648.jpg",
+ impression: U+"side-view-employee-using-printer-work_23-2149713670.jpg",
+ contact: U+"female-remote-worker-answering-phone-call-working-laptop-modern-home-office-woman-discussing-business-plans-with-company-colleagues-smartphone-freelancer-chatting-with-clients_482257-49273.jpg",
+ laptop: U+"laptop-with-blank-white-screen-office-desk_23-2147879865.jpg",
+ monitor: U+"desktop-with-computer_23-2148110247.jpg",
+ printer: U+"white-printer-table_140725-7744.jpg",
+ printer2: U+"home-printer-based-toner_23-2149287460.jpg",
+ toner: U+"close-up-printer-toner_23-2149287479.jpg",
+ ink: U+"still-life-cmyk-toners-assortment_23-2149120692.jpg",
+ paper: U+"printer-white-sheets_1232-570.jpg",
+ chair: U+"comfortable-office-chair_1385-1386.jpg",
+ desk: U+"office-desktop-with-swivel-chair_23-2148174108.jpg"
+};
+const CATS = [
+ ["laptop","Informatique","Ordinateurs portables et de bureau, écrans, accessoires et périphériques."],
+ ["printer","Imprimantes","Jet d’encre, laser et multifonctions pour la maison et l’entreprise."],
+ ["ink","Consommables","Cartouches d’encre et toners d’origine et compatibles pour toutes les grandes marques."],
+ ["notebook","Papeterie","Rames de papier, cahiers, classeurs, stylos et fournitures de bureau."],
+ ["file","Impression","Impression, photocopie, reliure et travaux sur mesure pour vos documents.","services"],
+ ["chair","Mobilier","Bureaux, fauteuils, armoires et rangements fonctionnels."]
+];
+const P = [
+ {id:1,cat:"Informatique",nom:"Ordinateur portable HP",ds:"Intel Core i5, 8 Go RAM, SSD 256 Go.",img:"laptop",alt:["monitor","desk"],txt:"Un portable fiable pour le travail, les études et la gestion quotidienne de votre activité.",sp:[["Processeur","Intel Core i5"],["Mémoire","8 Go"],["Stockage","SSD 256 Go"],["Écran","15,6 pouces"],["Garantie","[À PRÉCISER]"]]},
+ {id:2,cat:"Informatique",nom:"Écran 24 pouces Full HD",ds:"Dalle IPS, HDMI et VGA.",img:"monitor",alt:["laptop","desk"],txt:"Un grand écran confortable pour le bureau, idéal en double affichage.",sp:[["Taille","24 pouces"],["Résolution","Full HD 1920 × 1080"],["Connectique","HDMI, VGA"],["Garantie","[À PRÉCISER]"]]},
+ {id:3,cat:"Imprimantes",nom:"Imprimante multifonction Canon",ds:"Impression, copie et numérisation, Wi-Fi.",img:"printer",alt:["paper","ink"],top:1,txt:"Imprimez, copiez et numérisez en couleur depuis votre ordinateur ou votre téléphone grâce au Wi-Fi. Idéale pour la maison, les petits bureaux et les écoles.",sp:[["Fonctions","Impression, copie, numérisation"],["Technologie","Jet d’encre couleur"],["Connectivité","Wi-Fi, USB"],["Format","A4"],["Garantie","[À PRÉCISER]"]]},
+ {id:4,cat:"Imprimantes",nom:"Imprimante laser monochrome",ds:"Rapide et économique pour le bureau.",img:"printer2",alt:["toner","paper"],txt:"Une laser noir et blanc rapide, au coût par page réduit, pensée pour les bureaux.",sp:[["Technologie","Laser monochrome"],["Format","A4"],["Connectivité","USB, réseau"],["Garantie","[À PRÉCISER]"]]},
+ {id:5,cat:"Consommables",nom:"Toner laser HP noir",ds:"Cartouche d’origine, haut rendement.",img:"toner",alt:["printer2","paper"],top:1,txt:"Toner d’origine pour une impression nette et régulière. D’autres références sont disponibles en boutique.",sp:[["Couleur","Noir"],["Type","Toner laser d’origine"],["Compatibilité","Selon modèle – nous consulter"]]},
+ {id:6,cat:"Consommables",nom:"Pack cartouches d’encre couleur",ds:"Cyan, magenta et jaune.",img:"ink",alt:["printer","paper"],txt:"Le trio de couleurs pour vos impressions jet d’encre.",sp:[["Couleurs","Cyan, magenta, jaune"],["Type","Cartouches jet d’encre"],["Compatibilité","Selon modèle – nous consulter"]]},
+ {id:7,cat:"Papeterie",nom:"Rame de papier A4 80 g",ds:"500 feuilles, blanc extra.",img:"paper",alt:["printer","printer2"],txt:"Papier blanc A4 pour toutes vos impressions et photocopies. Tarifs dégressifs par carton.",sp:[["Format","A4"],["Grammage","80 g/m²"],["Feuilles","500"]]},
+ {id:8,cat:"Mobilier",nom:"Fauteuil de bureau ergonomique",ds:"Dossier confortable, accoudoirs, hauteur réglable.",img:"chair",alt:["desk","laptop"],top:1,txt:"Un fauteuil confortable pour de longues journées de travail.",sp:[["Réglages","Hauteur, inclinaison"],["Accoudoirs","Oui"],["Roulettes","Oui"]]},
+ {id:9,cat:"Mobilier",nom:"Bureau de direction",ds:"Plateau large avec caisson de rangement.",img:"desk",alt:["chair","laptop"],txt:"Un bureau spacieux et élégant pour recevoir vos clients.",sp:[["Plateau","Grand format"],["Rangement","Caisson intégré"],["Montage","Sur demande"]]}
+];
+P.find(p=>p.id===1).top=1;
+const SERV = [["printer","Impression & photocopie","Noir et blanc ou couleur, du simple document aux grandes quantités."],["book","Reliure & finition","Reliure, plastification et mise en forme de vos dossiers et mémoires."],["file","Devis entreprises","Une offre sur mesure pour équiper vos bureaux, écoles ou administrations."],["truck","Livraison à Dakar","Vos commandes livrées à Dakar et environs."],["wrench","Installation de matériel","Mise en service de vos imprimantes et ordinateurs. [À CONFIRMER]"],["headset","Conseil personnalisé","Nous vous aidons à choisir le bon matériel au meilleur prix."]];
+const TARIFS = [["Impression A4 noir et blanc","[PRIX] / page"],["Impression A4 couleur","[PRIX] / page"],["Photocopie A4","[PRIX] / page"],["Reliure","à partir de [PRIX]"],["Plastification A4","[PRIX] / feuille"]];
+const FEAT = [["tag","Meilleur prix","Des tarifs compétitifs garantis"],["layers","Le meilleur choix","Grandes marques et large stock"],["headset","Conseils d’experts","Une équipe à votre écoute"],["truck","Livraison rapide","À Dakar et environs"]];
+
+const $ = s => document.querySelector(s);
+const ic = (n, c="ico") => `<svg class="${c}"><use href="#i-${n}"/></svg>`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.querySelectorAll("img[data-img]").forEach(i => { i.src = IMG[i.dataset.img]; i.loading = "lazy"; });
+
+// ---- panier devis ----
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem("bic_devis") || "{}"); } catch(e) {}
+const save = () => { try { localStorage.setItem("bic_devis", JSON.stringify(cart)); } catch(e) {} badge(); };
+const badge = () => { $("#badge").textContent = Object.values(cart).reduce((a,b)=>a+b,0); };
+function add(id, q=1){ cart[id] = (cart[id]||0) + q; save(); toast(`Ajouté à votre devis : ${esc(P.find(p=>p.id==id).nom)} · <a href="#/devis">Voir ma sélection</a>`); }
+let tt; function toast(h){ const t=$("#toast"); t.innerHTML=h; t.classList.add("show"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("show"),3200); }
+
+const card = p => `<article class="card prod"><a href="#/produit/${p.id}" class="im" aria-label="${esc(p.nom)}"><img loading="lazy" src="${IMG[p.img]}" alt="${esc(p.nom)}"></a><div class="bd"><span class="ct">${p.cat}</span><h3><a href="#/produit/${p.id}" style="color:inherit">${esc(p.nom)}</a></h3><p class="ds">${esc(p.ds)}</p><div class="ft"><span class="price">Prix sur demande</span><button class="mini" data-add="${p.id}">${ic("cart")}Devis</button></div></div></article>`;
+
+// ---- rendus statiques ----
+$("#feats").innerHTML = FEAT.map(([i,a,b])=>`<div class="feat"><span class="tile">${ic(i)}</span><div><h3>${a}</h3><p>${b}</p></div></div>`).join("");
+$("#cats").innerHTML = CATS.map(([i,t,d,l])=>`<a class="card cat" href="${l?"#/"+l:"#/catalogue/"+t}"><span class="tile">${ic(i)}</span><h3>${t==="Consommables"?"Cartouches &amp; toners":t==="Mobilier"?"Mobilier de bureau":t}</h3><p>${d}</p><span class="more">${l?"Découvrir le service":"Voir les produits"}${ic("arrow","ico")}</span></a>`).join("");
+$("#top").innerHTML = P.filter(p=>p.top).map(card).join("");
+$("#servs").innerHTML = SERV.map(([i,t,d])=>`<div class="card cat" style="cursor:default"><span class="tile">${ic(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join("");
+$("#tarifs").innerHTML = TARIFS.map(([a,b])=>`<div class="spec" style="font-size:15px"><span style="color:var(--ink)">${a}</span><b style="color:var(--navy)">${b}</b></div>`).join("");
+
+// ---- catalogue ----
+let fcat = "Tous", q = "";
+function renderCatalogue(){
+  const cats = ["Tous", ...new Set(P.map(p=>p.cat))];
+  $("#fcats").innerHTML = cats.map(c=>`<button class="fbtn ${c===fcat?"on":""}" data-cat="${c}"><span>${c}</span><span>${c==="Tous"?P.length:P.filter(p=>p.cat===c).length}</span></button>`).join("");
+  let l = P.filter(p => (fcat==="Tous"||p.cat===fcat) && (!q || (p.nom+" "+p.ds+" "+p.cat).toLowerCase().includes(q.toLowerCase())));
+  const s = $("#sort").value; if (s==="a") l.sort((a,b)=>a.nom.localeCompare(b.nom)); if (s==="z") l.sort((a,b)=>b.nom.localeCompare(a.nom));
+  $("#count").innerHTML = `<b style="color:var(--ink)">${l.length}</b> produit${l.length>1?"s":""}${q?` pour « ${esc(q)} »`:""}`;
+  $("#list").innerHTML = l.length ? l.map(card).join("") : `<div class="empty" style="grid-column:1/-1">Aucun produit trouvé. <a href="https://wa.me/${WA}" target="_blank" rel="noopener">Demandez-le-nous sur WhatsApp</a>, on le trouve pour vous.</div>`;
+}
+$("#sort").addEventListener("change", renderCatalogue);
+
+// ---- fiche produit ----
+function renderProduit(id){
+  const p = P.find(x=>x.id==id) || P[2]; let qty = 1, tab = "d";
+  const imgs = [p.img, ...p.alt];
+  const rel = P.filter(x=>x.id!==p.id && (x.cat===p.cat || x.top)).slice(0,4);
+  const draw = () => {
+    $("#pdetail").innerHTML = `<nav class="crumb" style="color:var(--gray);margin-bottom:28px"><a href="#/" style="color:var(--gray)">Accueil</a>${ic("chev")}<a href="#/catalogue" style="color:var(--gray)">Catalogue</a>${ic("chev")}<a href="#/catalogue/${p.cat}" style="color:var(--gray)">${p.cat}</a>${ic("chev")}<b style="color:var(--ink)">${esc(p.nom)}</b></nav>
+    <div class="pd"><div class="gal"><div class="main"><img id="mainimg" src="${IMG[imgs[0]]}" alt="${esc(p.nom)}"></div><div class="thumbs">${imgs.map((k,i)=>`<button data-th="${k}" class="${i?"":"on"}" aria-label="Voir l’image ${i+1}"><img src="${IMG[k]}" alt=""></button>`).join("")}</div></div>
+    <div style="display:flex;flex-direction:column;gap:20px"><span class="eyebrow" style="color:var(--blue)">${p.cat}</span><h1 style="font-size:clamp(28px,3.5vw,36px);line-height:1.2">${esc(p.nom)}</h1><span class="avail" style="align-self:flex-start">${ic("check")}Disponible en boutique</span><p class="lead">${esc(p.txt)}</p>
+    <div style="background:var(--bg);border-radius:16px;padding:20px"><small style="color:var(--gray)">Prix</small><div style="font-size:26px;font-weight:700;color:var(--navy)">Prix sur demande</div><small style="color:var(--gray)">Devis gratuit, réponse rapide par WhatsApp.</small></div>
+    <div class="row" style="align-items:center"><div class="qty"><button data-q="-1" aria-label="Diminuer">−</button><span>${qty}</span><button data-q="1" aria-label="Augmenter">+</button></div><button class="btn b-red" data-addq="${p.id}">${ic("cart")}Ajouter au devis</button><a class="btn b-green" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Bonjour BIC Équipement, je souhaite un devis pour : "+p.nom+" (quantité : "+qty+").")}">${ic("chat")}Commander sur WhatsApp</a></div>
+    <div class="row" style="gap:20px;font-size:13px;color:var(--gray)"><span style="display:flex;gap:8px;align-items:center">${ic("truck")}Livraison à Dakar</span><span style="display:flex;gap:8px;align-items:center">${ic("shield")}Produit neuf et garanti</span><span style="display:flex;gap:8px;align-items:center">${ic("headset")}Conseil avant achat</span></div></div></div>
+    <div class="card" style="padding:28px;margin-top:40px;display:flex;flex-direction:column;gap:20px"><div class="tabs"><button data-tab="d" class="${tab==="d"?"on":""}">Description</button><button data-tab="s" class="${tab==="s"?"on":""}">Caractéristiques</button><button data-tab="l" class="${tab==="l"?"on":""}">Livraison &amp; retrait</button></div>
+    <div>${tab==="d"?`<p class="lead" style="max-width:820px">${esc(p.txt)} Notre équipe vous conseille et peut vous proposer des alternatives selon votre budget.</p>`:tab==="s"?`<div style="max-width:720px">${p.sp.map(([a,b])=>`<div class="spec"><span>${a}</span><b style="font-weight:500">${b}</b></div>`).join("")}</div>`:`<p class="lead" style="max-width:820px">Retrait gratuit à la boutique, Médina rue 17 x 18. Livraison possible à Dakar et environs : frais et délais confirmés avec votre devis.</p>`}</div></div>
+    <h2 style="font-size:28px;margin:48px 0 24px">Vous aimerez aussi</h2><div class="grid g4">${rel.map(card).join("")}</div>`;
+  };
+  draw();
+  $("#pdetail").onclick = e => {
+    const t = e.target.closest("button"); if (!t) return;
+    if (t.dataset.q) { qty = Math.max(1, qty + +t.dataset.q); draw(); }
+    else if (t.dataset.tab) { tab = t.dataset.tab; draw(); }
+    else if (t.dataset.th) { $("#mainimg").src = IMG[t.dataset.th]; document.querySelectorAll(".thumbs button").forEach(b=>b.classList.toggle("on", b===t)); }
+    else if (t.dataset.addq) { add(+t.dataset.addq, qty); }
+  };
+}
+
+// ---- devis ----
+function renderDevis(){
+  const ids = Object.keys(cart).filter(k=>cart[k]>0);
+  const n = ids.reduce((a,k)=>a+cart[k],0);
+  $("#dcount").innerHTML = ids.length ? `<b style="color:var(--ink)">${ids.length}</b> produit${ids.length>1?"s":""} · ${n} article${n>1?"s":""}` : "";
+  $("#lines").innerHTML = ids.length ? ids.map(k=>{ const p=P.find(x=>x.id==k); return `<div class="line"><img src="${IMG[p.img]}" alt=""><div class="in"><span class="ct" style="font-size:12px;font-weight:600;color:var(--blue);letter-spacing:1px;text-transform:uppercase">${p.cat}</span><div style="font-weight:600">${esc(p.nom)}</div><small style="color:var(--gray)">Prix sur demande</small></div><div class="qty"><button data-dq="${k}" data-d="-1" aria-label="Diminuer">−</button><span>${cart[k]}</span><button data-dq="${k}" data-d="1" aria-label="Augmenter">+</button></div><button class="del" data-del="${k}" aria-label="Retirer">${ic("trash")}</button></div>`; }).join("")
+    : `<div class="card empty"><p style="font-weight:600;color:var(--ink);margin-bottom:14px">Votre sélection est vide</p><a class="btn b-navy" href="#/catalogue">${ic("grid")}Parcourir le catalogue</a></div>`;
+}
+$("#lines").addEventListener("click", e => { const t=e.target.closest("button"); if(!t) return;
+  if (t.dataset.del) delete cart[t.dataset.del]; else if (t.dataset.dq) cart[t.dataset.dq] = Math.max(1, cart[t.dataset.dq] + +t.dataset.d);
+  save(); renderDevis(); });
+
+// ---- formulaires -> WhatsApp ----
+const wa = txt => window.open(`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`, "_blank", "noopener");
+$("#devisForm").addEventListener("submit", e => { e.preventDefault(); const f = new FormData(e.target);
+  const ids = Object.keys(cart).filter(k=>cart[k]>0);
+  if (!ids.length) { toast("Ajoutez au moins un produit à votre sélection."); return; }
+  wa(`Bonjour BIC Équipement, je souhaite un devis :\n${ids.map(k=>"- "+P.find(x=>x.id==k).nom+" × "+cart[k]).join("\n")}\n\nNom : ${f.get("nom")}\nTéléphone : ${f.get("tel")}\nRéception : ${f.get("mode")}${f.get("msg")?"\nPrécisions : "+f.get("msg"):""}`); });
+$("#contactForm").addEventListener("submit", e => { e.preventDefault(); const f = new FormData(e.target);
+  wa(`Bonjour BIC Équipement,\nObjet : ${f.get("objet")}\n\n${f.get("msg")}\n\n${f.get("nom")} (${f.get("qui")}) – ${f.get("tel")}${f.get("mail")?" – "+f.get("mail"):""}`); });
+$("#printForm").addEventListener("submit", e => { e.preventDefault(); const f = new FormData(e.target);
+  wa(`Bonjour BIC Équipement, demande d’impression :\nType : ${f.get("type")}\nExemplaires : ${f.get("nb")}${f.get("msg")?"\nInstructions : "+f.get("msg"):""}\n\n${f.get("nom")} – ${f.get("tel")}\n(Je vous envoie mes fichiers dans ce chat.)`); });
+
+// ---- interactions globales ----
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-add]"); if (a) { add(+a.dataset.add); a.classList.add("ok"); a.innerHTML = ic("check")+"Ajouté"; setTimeout(()=>{a.classList.remove("ok"); a.innerHTML = ic("cart")+"Devis";},1500); }
+  const c = e.target.closest("[data-cat]"); if (c) { q = ""; $("#q").value = ""; location.hash = "#/catalogue/" + (c.dataset.cat==="Tous" ? "" : c.dataset.cat); }
+});
+$("#burger").addEventListener("click", () => { const m=$("#menu"); m.classList.toggle("open"); $("#burger").setAttribute("aria-expanded", m.classList.contains("open")); });
+$("#searchForm").addEventListener("submit", e => { e.preventDefault(); q = $("#q").value.trim(); fcat = "Tous"; if (location.hash.startsWith("#/catalogue")) renderCatalogue(); location.hash = "#/catalogue"; });
+
+// ---- routeur ----
+function route(){
+  const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  const pg = ["catalogue","produit","services","apropos","contact","devis"].includes(parts[0]) ? parts[0] : "accueil";
+  document.querySelectorAll(".page").forEach(s => s.classList.toggle("on", s.id === "p-" + pg));
+  document.querySelectorAll("nav.menu a").forEach(a => a.classList.toggle("on", a.dataset.p === (pg==="produit"?"catalogue":pg)));
+  $("#menu").classList.remove("open");
+  if (pg === "catalogue") { if (parts[1] !== undefined) { fcat = parts[1] || "Tous"; } renderCatalogue(); }
+  if (pg === "produit") renderProduit(parts[1]);
+  if (pg === "devis") renderDevis();
+  const nt = {accueil:"Bureautique, informatique et consommables à Dakar",catalogue:"Catalogue",produit:"Produit",services:"Services",apropos:"À propos",contact:"Contact",devis:"Demande de devis"}[pg];
+  document.title = "BIC Équipement – " + nt;
+  window.scrollTo({top:0, behavior:"instant"});
+}
+window.addEventListener("hashchange", route);
+badge(); route();
+</script>
+</body>
+</html>
