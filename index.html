@@ -269,6 +269,7 @@ footer .bot{border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-t
 .cbar b{font-size:15px}
 .cbar .btn{min-height:42px;border-radius:999px;padding:0 18px}
 body.hascart .wa-float{bottom:92px}
+body.hascart .toast{bottom:96px}
 .prod:focus-within,.chip:focus-visible,.btn:focus-visible,.mini:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media (max-width:560px){.shophead .csearch{flex:1 1 100%}.cbar{left:12px;right:12px;transform:translateY(140%);justify-content:space-between}.cbar.show{transform:none}.hero{padding:36px 0 44px}.step{width:100%;justify-content:space-between}}
 .prod .im img{opacity:0;transition:opacity .35s,transform .4s}.prod .im img.ld{opacity:1}
@@ -669,7 +670,7 @@ $("#printForm").addEventListener("submit", e => { e.preventDefault(); const f = 
 
 // ---- interactions globales ----
 document.addEventListener("click", e => {
-  const a = e.target.closest("[data-add]"); if (a) { add(+a.dataset.add); }
+  const a = e.target.closest("[data-add]"); if (a) { add(+a.dataset.add, 1, true); }
   const inc = e.target.closest("[data-inc]"); if (inc) { const k = inc.dataset.inc; cart[k] = (cart[k]||0) + +inc.dataset.d; if (cart[k]<=0) delete cart[k]; save(); }
   const c = e.target.closest("[data-cat]"); if (c) { q = ""; $("#q").value = ""; location.hash = "#/catalogue/" + (c.dataset.cat==="Tous" ? "" : encodeURIComponent(c.dataset.cat)); }
   if (e.target.closest("[data-clear]")) { q = ""; $("#q").value = ""; renderCatalogue(); }
