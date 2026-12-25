@@ -284,6 +284,15 @@ body.hascart .toast{bottom:96px}
 @media (max-width:560px){.line{flex-wrap:wrap}.line .in{flex:1 1 150px}}
 @media (max-width:900px){.order{position:static}}
 [hidden]{display:none!important}
+.legal-links{display:flex;gap:18px;flex-wrap:wrap}.legal-links a{margin:0}
+.legal{max-width:860px}
+.legal article{padding-top:40px;scroll-margin-top:90px}
+.legal h2{font-size:28px;margin-bottom:8px}
+.legal h3{font-size:17px;margin:22px 0 6px}
+.legal p{color:var(--gray);line-height:1.7}
+.preview{background:var(--bg);border:0;padding:12px 16px}
+.preview summary{font-size:14px;color:var(--navy)}
+.preview pre{white-space:pre-wrap;font:13px/1.55 Poppins,sans-serif;color:var(--ink);margin:10px 0 0}
 </style>
 </head>
 <body>
@@ -322,13 +331,6 @@ body.hascart .toast{bottom:96px}
 <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
 <symbol id="i-ig" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
 </svg>
-
-<div class="topbar"><div class="wrap">
-<span><svg class="ico"><use href="#i-pin"/></svg>Médina, rue 17 x 18 – Dakar</span>
-<a href="tel:+221772785892"><svg class="ico"><use href="#i-phone"/></svg>+221 77 278 58 92</a>
-<a class="mail" href="mailto:cb2s2020@gmail.com"><svg class="ico"><use href="#i-mail"/></svg>cb2s2020@gmail.com</a>
-<span class="right">Livraison à Dakar et environs</span>
-</div></div>
 
 <header class="main"><div class="wrap">
 <a class="logo" href="#/" aria-label="BIC Équipement – accueil"><img src="logo.svg" alt="BIC Équipement SARL"></a>
@@ -462,8 +464,35 @@ body.hascart .toast{bottom:96px}
 <label><input type="radio" name="mode" value="Livraison"><span><svg class="ico"><use href="#i-truck"/></svg>Livraison</span></label>
 </div>
 <label class="field" id="addrField" hidden>Quartier de livraison<input name="addr" placeholder="Ex. Sacré-Cœur, Parcelles…" autocomplete="address-level3"></label>
+<details class="preview"><summary>Aperçu du message WhatsApp</summary><pre id="msgPrev"></pre></details>
 <button class="btn b-green big" type="submit"><svg class="ico"><use href="#i-chat"/></svg>Commander sur WhatsApp</button>
 <p class="hint">Votre panier s’envoie en un clic. Nous confirmons prix, disponibilité et paiement directement sur WhatsApp.</p></form>
+</div></div>
+</section>
+<!-- LEGAL -->
+<section class="page" id="p-legal">
+<div class="phero sm"><div class="wrap"><nav class="crumb"><a href="#/">Accueil</a><svg class="ico" style="width:14px"><use href="#i-chev"/></svg><b>Informations légales</b></nav><h1>Informations légales</h1></div></div>
+<div class="sec"><div class="wrap legal">
+<nav class="chips"><a class="chip" href="#/legal/mentions">Mentions légales</a><a class="chip" href="#/legal/cgv">Conditions générales de vente</a><a class="chip" href="#/legal/confidentialite">Confidentialité</a></nav>
+<article id="lg-mentions"><h2>Mentions légales</h2>
+<h3>Éditeur du site</h3><p>BIC Équipement SARL, société à responsabilité limitée de droit sénégalais.<br>Siège : Médina, rue 17 x 18, Dakar, Sénégal.<br>Téléphone / WhatsApp : +221 77 278 58 92 · E-mail : cb2s2020@gmail.com</p>
+<h3>Hébergement</h3><p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+<h3>Propriété intellectuelle</h3><p>Le logo, les textes et la mise en page du site appartiennent à BIC Équipement SARL. Les marques et visuels des produits présentés appartiennent à leurs propriétaires respectifs et sont utilisés à titre d’illustration. Toute reproduction sans autorisation est interdite.</p>
+<h3>Responsabilité</h3><p>Les informations du site, notamment les prix et caractéristiques, sont données à titre indicatif et peuvent évoluer. Elles sont confirmées lors de chaque commande.</p></article>
+<article id="lg-cgv"><h2>Conditions générales de vente</h2>
+<h3>1. Objet</h3><p>Les présentes conditions s’appliquent aux ventes de matériel informatique, d’impression, de consommables, de papeterie, de mobilier et aux services d’impression réalisés par BIC Équipement SARL auprès des particuliers et des professionnels.</p>
+<h3>2. Commande</h3><p>Le client compose son panier sur le site puis l’envoie par WhatsApp, ou commande en boutique ou par téléphone. La commande n’est ferme qu’après confirmation par BIC Équipement de la disponibilité et du prix final.</p>
+<h3>3. Prix</h3><p>Les prix sont exprimés en francs CFA (FCFA). Les prix affichés sur le site sont indicatifs ; le prix applicable est celui confirmé au client au moment de la commande. Les éventuels frais de livraison sont communiqués avant validation.</p>
+<h3>4. Paiement</h3><p>Le paiement s’effectue selon les modalités convenues lors de la confirmation de commande, au plus tard à la remise du matériel. Le matériel reste la propriété de BIC Équipement jusqu’au paiement complet.</p>
+<h3>5. Retrait et livraison</h3><p>Les commandes peuvent être retirées en boutique (Médina, rue 17 x 18) ou livrées à Dakar et environs. Les délais sont communiqués à titre indicatif lors de la confirmation. Le client vérifie l’état du matériel à la réception et signale immédiatement toute anomalie.</p>
+<h3>6. Garantie</h3><p>Les produits neufs bénéficient de la garantie du fabricant selon les conditions propres à chaque marque. La garantie ne couvre pas les dommages dus à une mauvaise utilisation, une chute, une surtension ou une intervention non autorisée.</p>
+<h3>7. Retours</h3><p>Un produit défectueux à la livraison doit être signalé rapidement à BIC Équipement, qui procède après vérification à son échange ou à sa réparation. Les consommables ouverts et les produits commandés spécialement ne sont ni repris ni échangés, sauf défaut.</p>
+<h3>8. Litiges</h3><p>Les présentes conditions sont soumises au droit sénégalais. En cas de différend, une solution amiable est recherchée en priorité ; à défaut, les tribunaux de Dakar sont compétents.</p></article>
+<article id="lg-confidentialite"><h2>Politique de confidentialité</h2>
+<p>Le site ne crée pas de compte client et n’utilise pas de cookies publicitaires. Le contenu de votre panier est enregistré uniquement dans votre navigateur.</p>
+<p>Lorsque vous nous écrivez sur WhatsApp, par e-mail ou par téléphone, nous utilisons votre nom, votre numéro et votre adresse de livraison uniquement pour traiter votre demande ou votre commande. Ces données ne sont ni vendues ni cédées à des tiers.</p>
+<p>Conformément à la loi n° 2008-12 sur la protection des données à caractère personnel, vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à cb2s2020@gmail.com. Vous pouvez aussi saisir la Commission de protection des données personnelles (CDP).</p>
+<p>La carte de la page Contact est fournie par Google Maps, qui applique ses propres règles de confidentialité.</p></article>
 </div></div>
 </section>
 </main>
@@ -476,7 +505,7 @@ body.hascart .toast{bottom:96px}
 <div><h4>Services</h4><a href="#/services">Impression &amp; reliure</a><a href="#/devis">Devis entreprises</a><a href="#/contact">Livraison à Dakar</a></div>
 <div><h4>Nous trouver</h4><a href="#/contact">Médina, rue 17 x 18, Dakar</a><a href="tel:+221772785892">+221 77 278 58 92</a><a href="mailto:cb2s2020@gmail.com">cb2s2020@gmail.com</a><a href="#/apropos">À propos</a></div>
 </div>
-<div class="bot"><span>© 2026 BIC Équipement SARL</span><span class="credit">Prix indicatifs en FCFA · Photos d’ambiance : Freepik</span></div>
+<div class="bot"><span>© 2026 BIC Équipement SARL</span><nav class="legal-links"><a href="#/legal/mentions">Mentions légales</a><a href="#/legal/cgv">CGV</a><a href="#/legal/confidentialite">Confidentialité</a></nav></div>
 </div></footer>
 
 <a class="wa-float" href="https://wa.me/221772785892" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
@@ -636,7 +665,7 @@ function renderProduit(id){
   const rel = P.filter(x=>x.id!==p.id && x.cat===p.cat).slice(0,4);
   const specs = p.ds.split(" · ");
   const draw = () => {
-    const msg = `Bonjour BIC Équipement, je souhaite commander : ${p.nom} × ${qty}${p.px?` (prix affiché : ${fcfa(p.px)})`:""}.`;
+    const msg = orderMsg([[p,qty]], "Retrait");
     $("#pdetail").innerHTML = `<nav class="crumb" style="color:var(--gray);margin-bottom:24px"><a href="#/catalogue" style="color:var(--gray)">Catalogue</a>${ic("chev")}<a href="#/catalogue/${encodeURIComponent(p.cat)}" style="color:var(--gray)">${p.cat}</a></nav>
     <div class="pd"><div class="gal"><div class="main${p.ph?" ph":""}"><img id="mainimg" src="${p.img[0]}" alt="${esc(p.nom)}"></div>${p.img.length>1?`<div class="thumbs">${p.img.map((u,i)=>`<button data-th="${i}" class="${i?"":"on"}${p.ph?" ph":""}" aria-label="Image ${i+1}"><img src="${u}" alt=""></button>`).join("")}</div>`:""}</div>
     <div style="display:flex;flex-direction:column;gap:18px"><span class="eyebrow" style="color:var(--blue)">${esc(p.mq)}</span><h1 style="font-size:clamp(26px,3.2vw,34px);line-height:1.2">${esc(p.nom)}</h1>
@@ -662,6 +691,7 @@ function renderDevis(){
   $("#lines").innerHTML = ids.length ? ids.map(k=>{ const p=byId(k); return `<div class="line"><a href="#/produit/${p.id}" class="lim${p.ph?" ph":""}"><img src="${p.img[0]}" alt=""></a><div class="in"><div style="font-weight:600">${esc(p.nom)}</div><small style="color:var(--gray)">${p.px?fcfa(p.px)+" / unité":"Prix sur devis"}</small></div><div class="qty"><button data-dq="${k}" data-d="-1" aria-label="Diminuer">−</button><span>${cart[k]}</span><button data-dq="${k}" data-d="1" aria-label="Augmenter">+</button></div><button class="del" data-del="${k}" aria-label="Retirer">${ic("trash")}</button></div>`; }).join("")
     : `<div class="card empty"><p style="font-weight:600;color:var(--ink);margin-bottom:14px">Votre panier est vide</p><a class="btn b-navy" href="#/catalogue">${ic("grid")}Parcourir le catalogue</a></div>`;
   const tot = ids.reduce((a,k)=>a+(byId(k).px||0)*cart[k],0), sd = ids.some(k=>!byId(k).px);
+  setTimeout(prev);
   $("#total").innerHTML = ids.length ? `<div class="tot"><span>Total indicatif</span><b>${fcfa(tot)}${sd?" + articles sur devis":""}</b></div>` : "";
 }
 $("#lines").addEventListener("click", e => { const t=e.target.closest("button"); if(!t) return;
@@ -669,14 +699,23 @@ $("#lines").addEventListener("click", e => { const t=e.target.closest("button");
   save(); renderDevis(); });
 
 // ---- formulaires -> WhatsApp ----
+function orderMsg(items, mode, addr){
+  const h = new Date().getHours(), salut = h>=18||h<5 ? "Bonsoir" : "Bonjour";
+  const lines = items.map(([p,n],i)=>`${i+1}. ${p.nom} × ${n}${p.px?` — ${fcfa(p.px*n)}${n>1?` (${fcfa(p.px)} l’unité)`:""}`:" — prix à confirmer"}`);
+  const tot = items.reduce((a,[p,n])=>a+(p.px||0)*n,0), nb = items.reduce((a,[,n])=>a+n,0), sd = items.some(([p])=>!p.px);
+  let txt = `${salut} BIC Équipement 👋\n\nJe souhaite commander ${nb>1?`ces ${nb} articles`:"cet article"} vu${nb>1?"s":""} sur votre site :\n\n${lines.join("\n")}\n\n💰 Total indicatif : ${fcfa(tot)}${sd?" (+ articles à chiffrer)":""}\n`;
+  if (mode==="Livraison") txt += `🚚 Livraison${addr?` à ${addr}`:" à Dakar"}\n\nPouvez-vous me confirmer la disponibilité, le prix final, les frais et le délai de livraison ?`;
+  else txt += `🏬 Retrait en boutique (Médina, rue 17 x 18)\n\nPouvez-vous me confirmer la disponibilité et quand je peux passer récupérer ma commande ?`;
+  return txt + "\n\nMerci !";
+}
 const wa = txt => window.open(`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`, "_blank", "noopener");
-$("#devisForm").addEventListener("change", e => { if (e.target.name==="mode") $("#addrField").hidden = e.target.value!=="Livraison"; });
+const prev = () => { const f = new FormData($("#devisForm")); const ids = Object.keys(cart).filter(k=>cart[k]>0); $("#msgPrev").textContent = ids.length ? orderMsg(ids.map(k=>[byId(k),cart[k]]), f.get("mode"), (f.get("addr")||"").trim()) : ""; };
+$("#devisForm").addEventListener("change", e => { if (e.target.name==="mode") $("#addrField").hidden = e.target.value!=="Livraison"; prev(); });
+$("#devisForm").addEventListener("input", prev);
 $("#devisForm").addEventListener("submit", e => { e.preventDefault(); const f = new FormData(e.target);
   const ids = Object.keys(cart).filter(k=>cart[k]>0);
   if (!ids.length) { toast("Votre panier est vide."); return; }
-  const tot = ids.reduce((a,k)=>a+(byId(k).px||0)*cart[k],0);
-  const mode = f.get("mode")==="Livraison" ? "Livraison"+(f.get("addr")?" à "+f.get("addr"):"") : f.get("mode");
-  wa(`Bonjour BIC Équipement, je souhaite commander :\n${ids.map(k=>{const p=byId(k);return "- "+p.nom+" × "+cart[k]+(p.px?" ("+fcfa(p.px)+")":"");}).join("\n")}\nTotal indicatif : ${fcfa(tot)}\nRéception : ${mode}`); });
+  wa(orderMsg(ids.map(k=>[byId(k),cart[k]]), f.get("mode"), (f.get("addr")||"").trim())); });
 $("#contactForm").addEventListener("submit", e => { e.preventDefault(); const f = new FormData(e.target);
   wa(`Bonjour BIC Équipement,\n\n${f.get("msg")}\n\n${f.get("nom")} (${f.get("qui")}) – ${f.get("tel")}`); });
 $("#printForm").addEventListener("submit", e => { e.preventDefault(); const f = new FormData(e.target);
@@ -695,7 +734,7 @@ $("#searchForm").addEventListener("submit", e => { e.preventDefault(); q = $("#q
 // ---- routeur ----
 function route(){
   const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
-  const pg = ["catalogue","produit","services","apropos","contact","devis"].includes(parts[0]) ? parts[0] : "accueil";
+  const pg = ["catalogue","produit","services","apropos","contact","devis","legal"].includes(parts[0]) ? parts[0] : "accueil";
   document.querySelectorAll(".page").forEach(s => s.classList.toggle("on", s.id === "p-" + pg));
   document.querySelectorAll("nav.menu a").forEach(a => a.classList.toggle("on", a.dataset.p === (pg==="produit"?"catalogue":pg)));
   $("#menu").classList.remove("open");
@@ -705,8 +744,9 @@ function route(){
   if (pg === "accueil") renderHome();
   badge();
   const pp = pg==="produit" && byId(parts[1]);
-  document.title = "BIC Équipement – " + (pp ? pp.nom : {accueil:"Informatique, impression et bureautique à Dakar",catalogue:fcat==="Tous"?"Catalogue":fcat,services:"Services",apropos:"À propos",contact:"Contact",devis:"Mon panier"}[pg] || "");
-  window.scrollTo({top:0, behavior:"instant"});
+  document.title = "BIC Équipement – " + (pp ? pp.nom : {accueil:"Informatique, impression et bureautique à Dakar",catalogue:fcat==="Tous"?"Catalogue":fcat,services:"Services",apropos:"À propos",contact:"Contact",devis:"Mon panier",legal:"Informations légales"}[pg] || "");
+  if (pg === "legal" && parts[1]) { const t = document.getElementById("lg-"+parts[1]); if (t) { setTimeout(()=>t.scrollIntoView({behavior:"instant"}),0); } }
+  else window.scrollTo({top:0, behavior:"instant"});
 }
 window.addEventListener("hashchange", route);
 badge(); route();
