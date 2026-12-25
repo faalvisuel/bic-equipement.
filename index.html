@@ -247,6 +247,31 @@ footer .bot{border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-t
  .cartbtn .lbl{display:none}.cartbtn{width:44px;padding:0}
 }
 @media (max-width:560px){.g3,.g4,#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.prod .bd{padding:12px}.prod h3{font-size:14px}.prod .ds{display:none}.price{font-size:14px}.mini{width:100%;justify-content:center}.cats .cat{padding:16px}.cats .tile{width:44px;height:44px}}
+.hero{padding:56px 0 64px}
+.hero h1{margin:0 0 20px}
+.shop{padding-top:56px}
+.shophead{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+.shophead .csearch{flex:0 1 380px;background:var(--bg);border-color:transparent}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 18px;scrollbar-width:none;scroll-snap-type:x proximity}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 14px Poppins,sans-serif;color:var(--ink);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip svg{width:18px;height:18px}
+.chip:hover{border-color:var(--navy)}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip small{font-size:12px;opacity:.65}
+#hlist{min-height:300px}
+#hlist .prod{animation:fade .3s both}
+.step{display:inline-flex;align-items:center;border:1.5px solid var(--green);border-radius:8px;overflow:hidden;height:34px}
+.step button{width:32px;height:100%;border:0;background:#fff;color:var(--green);font-size:18px;cursor:pointer}
+.step span{min-width:28px;text-align:center;font-weight:700;font-size:14px;color:var(--green)}
+.cbar{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);z-index:65;display:flex;align-items:center;gap:16px;background:var(--navy);color:#fff;border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 14px 40px rgba(15,23,42,.35);transition:transform .3s;font-size:14px;white-space:nowrap}
+.cbar.show{transform:translate(-50%,0)}
+.cbar b{font-size:15px}
+.cbar .btn{min-height:42px;border-radius:999px;padding:0 18px}
+body.hascart .wa-float{bottom:92px}
+.prod:focus-within,.chip:focus-visible,.btn:focus-visible,.mini:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media (max-width:560px){.shophead .csearch{flex:1 1 100%}.cbar{left:12px;right:12px;transform:translateY(140%);justify-content:space-between}.cbar.show{transform:none}.hero{padding:36px 0 44px}.step{width:100%;justify-content:space-between}}
+.prod .im img{opacity:0;transition:opacity .35s,transform .4s}.prod .im img.ld{opacity:1}
 </style>
 </head>
 <body>
@@ -309,22 +334,19 @@ footer .bot{border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-t
 <section class="page" id="p-accueil">
 <div class="hero"><div class="wrap">
 <div>
-<span class="pill"><span class="dot"></span>Particuliers &amp; professionnels · Dakar</span>
 <h1>Votre équipement de bureau, au meilleur prix</h1>
 <p class="l">Ordinateurs, imprimantes, cartouches, papeterie et mobilier : comparez les prix en ligne, recevez votre devis sur WhatsApp.</p>
 <div class="row" style="margin-top:28px"><a class="btn b-red" href="#/catalogue"><svg class="ico"><use href="#i-grid"/></svg>Voir le catalogue</a><a class="btn b-ghost" target="_blank" rel="noopener" href="https://wa.me/221772785892"><svg class="ico"><use href="#i-chat"/></svg>77 278 58 92</a></div>
 </div>
-<div class="hero-img"><img data-img="hero" alt="Une professionnelle travaille sur son ordinateur portable au bureau"><div class="float"><span class="tile"><svg class="ico"><use href="#i-truck"/></svg></span><div><b style="font-size:14px">Livraison rapide</b><div style="font-size:12px;color:var(--gray)">Partout à Dakar</div></div></div></div>
+<div class="hero-img"><img data-img="hero" alt="Une professionnelle travaille sur son ordinateur portable au bureau"></div>
+</div></div>
+<div class="sec shop" id="shop"><div class="wrap">
+<div class="shophead"><h2 class="h2">Nos produits</h2><form class="csearch" id="hsearch" role="search"><svg class="ico"><use href="#i-search"/></svg><input id="hq" type="search" placeholder="Rechercher un produit, une marque…" aria-label="Rechercher un produit"></form></div>
+<div class="chips" id="hcats" role="tablist" aria-label="Rayons"></div>
+<div class="grid g4" id="hlist" aria-live="polite"></div>
+<div style="text-align:center;margin-top:32px"><a class="btn b-navy" id="hmore" href="#/catalogue"></a></div>
 </div></div>
 <div class="bg"><div class="wrap feats" id="feats"></div></div>
-<div class="sec"><div class="wrap">
-<h2 class="h2" style="text-align:center">Nos rayons</h2>
-<div class="grid g4 cats" id="cats" style="margin-top:36px"></div>
-</div></div>
-<div class="sec bg"><div class="wrap">
-<div class="toolbar" style="align-items:flex-end;margin-bottom:32px"><h2 class="h2">Meilleures ventes</h2><a class="btn b-navy" href="#/catalogue">Tout le catalogue<svg class="ico"><use href="#i-arrow"/></svg></a></div>
-<div class="grid g4" id="top"></div>
-</div></div>
 <div class="sec navy"><div class="wrap">
 <h2 class="h2" style="text-align:center">Commander en 3 étapes</h2>
 <div class="grid g3 steps" style="margin-top:40px">
@@ -446,6 +468,7 @@ footer .bot{border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-t
 
 <a class="wa-float" href="https://wa.me/221772785892" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
 <div class="toast" id="toast" role="status"></div>
+<div class="cbar" id="cbar" aria-live="polite"><span id="cbartxt"></span><a class="btn b-red" href="#/devis"><svg class="ico"><use href="#i-cart"/></svg>Voir mon devis</a></div>
 
 <script>
 const WA = "221772785892";
@@ -467,7 +490,7 @@ const IMG = {
  desk: U+"office-desktop-with-swivel-chair_23-2148174108.jpg"
 };
 const S = "https://cdn.shopify.com/s/files/1/0686/1874/8141/files/";
-const im = (...f) => f.map(x => /^https?:/.test(x) ? x : S + x + "?width=700");
+const im = (...f) => f.map(x => /^https?:/.test(x) ? x : S + x + "?width=600");
 // [cat, marque, nom, caractéristiques, prix, ancien prix, images, top]
 const RAW = [
  ["Ordinateurs","Lenovo","Lenovo V15 – Core i5","Core i5 13ᵉ gén. · 8 Go · SSD 512 Go · 15,6″ Full HD",300000,0,im("Lenovo_V15.svg","Lenovo_V15_2.svg","Lenovo_V15_3.svg"),1],
@@ -535,29 +558,48 @@ const fcfa = n => n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g," ") + " FC
 const priceHtml = (p, big) => p.px ? `<span class="price${big?" big":""}">${p.mq==="Lexar"&&/partir/.test(p.ds)?"dès ":""}${fcfa(p.px)}</span>${p.old?`<s class="old">${fcfa(p.old)}</s>`:""}` : `<span class="price${big?" big":""}">Sur devis</span>`;
 document.querySelectorAll("img[data-img]").forEach(i => { i.src = IMG[i.dataset.img]; i.loading = "lazy"; });
 const byId = id => P.find(p=>p.id==id);
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 
 // ---- devis ----
 let cart = {};
 try { cart = JSON.parse(localStorage.getItem("bic_devis_v2") || "{}"); } catch(e) {}
 Object.keys(cart).forEach(k => { if (!byId(k)) delete cart[k]; });
 const save = () => { try { localStorage.setItem("bic_devis_v2", JSON.stringify(cart)); } catch(e) {} badge(); };
-const badge = () => { const n = Object.values(cart).reduce((a,b)=>a+b,0); $("#badge").textContent = n; $("#badge").hidden = !n; };
-function add(id, q=1){ cart[id] = (cart[id]||0) + q; save(); toast(`${esc(byId(id).nom)} ajouté · <a href="#/devis">Voir mon devis</a>`); }
+const badge = () => { const n = Object.values(cart).reduce((a,b)=>a+b,0); $("#badge").textContent = n; $("#badge").hidden = !n;
+  const tot = Object.keys(cart).reduce((a,k)=>a+(byId(k).px||0)*cart[k],0);
+  $("#cbartxt").innerHTML = `<b>${n} article${n>1?"s":""}</b> · ${fcfa(tot)}`;
+  const show = n>0 && !location.hash.startsWith("#/devis"); $("#cbar").classList.toggle("show", show); document.body.classList.toggle("hascart", show);
+  if (typeof syncActs==="function") syncActs(); };
+function add(id, q=1, silent){ cart[id] = (cart[id]||0) + q; save(); if(!silent) toast(`${esc(byId(id).nom)} ajouté au devis`); }
 let tt; function toast(h){ const t=$("#toast"); t.innerHTML=h; t.classList.add("show"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("show"),3200); }
 
-const card = p => `<article class="card prod"><a href="#/produit/${p.id}" class="im${p.ph?" ph":""}" aria-label="${esc(p.nom)}"><img loading="lazy" src="${p.img[0]}" alt="${esc(p.nom)}">${p.old?`<span class="promo">-${Math.round((1-p.px/p.old)*100)} %</span>`:""}</a><div class="bd"><span class="ct">${esc(p.mq)}</span><h3><a href="#/produit/${p.id}" style="color:inherit">${esc(p.nom)}</a></h3><p class="ds">${esc(p.ds)}</p><div class="ft"><div class="pr">${priceHtml(p)}</div><button class="mini" data-add="${p.id}" aria-label="Ajouter ${esc(p.nom)} au devis">${ic("cart")}Ajouter</button></div></div></article>`;
+const act = id => cart[id] ? `<div class="step"><button data-inc="${id}" data-d="-1" aria-label="Retirer un">−</button><span>${cart[id]}</span><button data-inc="${id}" data-d="1" aria-label="Ajouter un">+</button></div>` : `<button class="mini" data-add="${id}" aria-label="Ajouter au devis">${ic("cart")}Ajouter</button>`;
+const syncActs = () => document.querySelectorAll("[data-act]").forEach(el => el.innerHTML = act(el.dataset.act));
+const card = p => `<article class="card prod"><a href="#/produit/${p.id}" class="im${p.ph?" ph":""}" aria-label="${esc(p.nom)}"><img loading="lazy" decoding="async" onload="this.classList.add('ld')" src="${p.img[0]}" alt="${esc(p.nom)}">${p.old?`<span class="promo">-${Math.round((1-p.px/p.old)*100)} %</span>`:""}</a><div class="bd"><span class="ct">${esc(p.mq)}</span><h3><a href="#/produit/${p.id}" style="color:inherit">${esc(p.nom)}</a></h3><p class="ds">${esc(p.ds)}</p><div class="ft"><div class="pr">${priceHtml(p)}</div><div data-act="${p.id}">${act(p.id)}</div></div></div></article>`;
 
 // ---- rendus statiques ----
 const count = c => P.filter(p=>p.cat===c).length;
 $("#feats").innerHTML = FEAT.map(([i,a,b])=>`<div class="feat"><span class="tile">${ic(i)}</span><div><h3>${a}</h3><p>${b}</p></div></div>`).join("");
-$("#cats").innerHTML = CATS.map(([i,t,l])=>`<a class="card cat" href="${l?"#/"+l:"#/catalogue/"+encodeURIComponent(t)}"><span class="tile">${ic(i)}</span><h3>${t}</h3><span class="more">${l?"Service":count(t)+" produit"+(count(t)>1?"s":"")}${ic("arrow")}</span></a>`).join("");
-$("#top").innerHTML = P.filter(p=>p.top).slice(0,8).map(card).join("");
+let hcat = "Top", hq = "";
+const HCATS = [["tag","Top","Meilleures ventes"], ...CATS.filter(c=>!c[2]).map(([i,t])=>[i,t,t])];
+function renderHome(){
+  const words = norm(hq).split(/\s+/).filter(Boolean);
+  $("#hcats").innerHTML = HCATS.map(([i,k,t])=>`<button class="chip ${k===hcat&&!hq?"on":""}" role="tab" aria-selected="${k===hcat&&!hq}" data-h="${k}">${ic(i)}${t}${k!=="Top"?` <small>${count(k)}</small>`:""}</button>`).join("");
+  let l = hq ? P.filter(p=>words.every(w=>norm(p.nom+" "+p.ds+" "+p.cat+" "+p.mq).includes(w))) : hcat==="Top" ? P.filter(p=>p.top) : P.filter(p=>p.cat===hcat);
+  const total = l.length;
+  $("#hlist").innerHTML = total ? l.slice(0,8).map(card).join("") : `<div class="empty" style="grid-column:1/-1">Aucun résultat pour « ${esc(hq)} ». <a href="https://wa.me/${WA}?text=${encodeURIComponent("Bonjour, je cherche : "+hq)}" target="_blank" rel="noopener">Demandez-le sur WhatsApp</a>.</div>`;
+  const m = $("#hmore");
+  if (hq) { m.href = "#/catalogue"; m.innerHTML = `Voir les ${total} résultats${ic("arrow")}`; m.onclick = () => { q = hq; }; m.hidden = total<=8; }
+  else { m.href = hcat==="Top" ? "#/catalogue" : "#/catalogue/"+encodeURIComponent(hcat); m.onclick = null; m.innerHTML = hcat==="Top" ? `Voir tout le catalogue (${P.length})${ic("arrow")}` : `Voir les ${total} produits ${hcat}${ic("arrow")}`; m.hidden = hcat!=="Top" && total<=8; }
+}
+$("#hcats").addEventListener("click", e => { const b = e.target.closest("[data-h]"); if (!b) return; hcat = b.dataset.h; hq = ""; $("#hq").value = ""; renderHome(); b.scrollIntoView({inline:"nearest",block:"nearest",behavior:"smooth"}); });
+let ht; $("#hq").addEventListener("input", e => { clearTimeout(ht); ht = setTimeout(()=>{ hq = e.target.value.trim(); renderHome(); }, 150); });
+$("#hsearch").addEventListener("submit", e => { e.preventDefault(); if (hq) { q = hq; location.hash = "#/catalogue"; } });
 $("#servs").innerHTML = SERV.map(([i,t,d])=>`<div class="card cat" style="cursor:default"><span class="tile">${ic(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join("");
 $("#fcatlinks").innerHTML = CATS.filter(c=>!c[2]).map(([,t])=>`<a href="#/catalogue/${encodeURIComponent(t)}">${t}</a>`).join("");
 
 // ---- catalogue ----
 let fcat = "Tous", q = "";
-const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 function renderCatalogue(){
   const cats = ["Tous", ...CATS.filter(c=>!c[2]).map(c=>c[1])];
   $("#fcats").innerHTML = cats.map(c=>`<button class="fbtn ${c===fcat?"on":""}" data-cat="${c}"><span>${c}</span><span>${c==="Tous"?P.length:count(c)}</span></button>`).join("");
@@ -627,7 +669,8 @@ $("#printForm").addEventListener("submit", e => { e.preventDefault(); const f = 
 
 // ---- interactions globales ----
 document.addEventListener("click", e => {
-  const a = e.target.closest("[data-add]"); if (a) { add(+a.dataset.add); a.classList.add("ok"); a.innerHTML = ic("check")+"Ajouté"; setTimeout(()=>{a.classList.remove("ok"); a.innerHTML = ic("cart")+"Ajouter";},1500); }
+  const a = e.target.closest("[data-add]"); if (a) { add(+a.dataset.add); }
+  const inc = e.target.closest("[data-inc]"); if (inc) { const k = inc.dataset.inc; cart[k] = (cart[k]||0) + +inc.dataset.d; if (cart[k]<=0) delete cart[k]; save(); }
   const c = e.target.closest("[data-cat]"); if (c) { q = ""; $("#q").value = ""; location.hash = "#/catalogue/" + (c.dataset.cat==="Tous" ? "" : encodeURIComponent(c.dataset.cat)); }
   if (e.target.closest("[data-clear]")) { q = ""; $("#q").value = ""; renderCatalogue(); }
 });
@@ -644,6 +687,8 @@ function route(){
   if (pg === "catalogue") { fcat = parts[1] || "Tous"; renderCatalogue(); }
   if (pg === "produit") renderProduit(parts[1]);
   if (pg === "devis") renderDevis();
+  if (pg === "accueil") renderHome();
+  badge();
   const pp = pg==="produit" && byId(parts[1]);
   document.title = "BIC Équipement – " + (pp ? pp.nom : {accueil:"Informatique, impression et bureautique à Dakar",catalogue:fcat==="Tous"?"Catalogue":fcat,services:"Services",apropos:"À propos",contact:"Contact",devis:"Mon devis"}[pg] || "");
   window.scrollTo({top:0, behavior:"instant"});
