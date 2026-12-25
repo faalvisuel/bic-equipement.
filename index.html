@@ -280,6 +280,8 @@ body.hascart .toast{bottom:96px}
 .seg input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
 .btn.big{min-height:56px;font-size:16px}
 .order{position:sticky;top:100px}
+.line{flex-wrap:nowrap;gap:16px}.line .in{flex:1 1 auto;min-width:0}
+@media (max-width:560px){.line{flex-wrap:wrap}.line .in{flex:1 1 150px}}
 @media (max-width:900px){.order{position:static}}
 </style>
 </head>
